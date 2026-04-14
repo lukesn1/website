@@ -1,0 +1,163 @@
+ /* Custom Background - BYU Navy and Silver palette */
+        body {
+            background-color: #002e5d; /* BYU Navy */
+            color: #333;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #002e5d;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #9e9e9e;
+        }
+
+        nav {
+            background: #001e3e;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .main-content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #002e5d;
+            border-left: 5px solid #002e5d;
+            padding-left: 10px;
+        }
+
+        /* YouTube Container for Responsiveness */
+        .video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin: 25px 0;
+        }
+
+        .video-box iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+
+        a.back-top {
+            display: inline-block;
+            margin-top: 20px;
+            color: #002e5d;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        img {
+            max-width: 100%;
+            height: auto;      /* This keeps the proportions correct so it doesn't look squashed */
+            display: block;    /* Removes extra space at the bottom */
+            margin: 0 auto;    /* Centers the image if it's smaller than the container */
+            border-radius: 8px; /* Optional: gives it those nice rounded corners */
+        }
+        .tableau-container {
+            width: 100%;
+            margin: 30px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Ensure the image we fixed earlier is responsive */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        nav {
+            position: sticky; /* Or fixed, whichever you are using */
+            top: 0;
+            z-index: 9999;    /* This ensures it stays above the Tableau graph */
+            background-color: #002e5d; /* Make sure it has a solid background so the graph doesn't show through it */
+        }
+        .tableau-container {
+            position: relative;
+            z-index: 1; /* A low number keeps it in the background */
+        }
+        nav {
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+        .navigation-footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-bottom: 30px;
+        }
+
+        .resume-button {
+            display: inline-block;
+            background-color: #002e5d; /* BYU Navy */
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .resume-button:hover {
+            background-color: #004b87; /* Lighter blue on hover */
+            color: white;
+        }
+        .game-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #00ff41; /* Matrix Green */
+            color: #050505; /* Dark background */
+            text-decoration: none;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            border: 2px solid #00ff41;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 255, 65, 0.2);
+        }
+
+        .game-button:hover {
+            background-color: #050505;
+            color: #00ff41;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+            transform: translateY(-2px);
+        }
